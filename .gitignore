@@ -1,0 +1,18 @@
+# API Keys and Secrets
+.env
+.env.local
+config.json
+
+# Large Dependency Folders
+node_modules/
+__pycache__/
+venv/
+.venv/
+
+# System-specific files
+.DS_Store
+Thumbs.db
+
+# Windsurf/IDE specific
+.cursor/
+.windsurf/
